@@ -81,4 +81,3 @@ plt.show()
 
 policy_formatted = best_policy.reshape(-1, 1)
 final_steps = cm.policy2gif(policy_formatted, mouseInitLoc=[0,3], filebaseName='1d_optimal_run')
-231321321
